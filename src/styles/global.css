@@ -64,6 +64,7 @@ body {
 /* Ensure prose headings inherit theme text color in all modes. */
 .prose {
   --tw-prose-headings: rgb(var(--color-text-base));
+  padding-inline: clamp(0.25rem, 1.5vw, 0.5rem);
 }
 
 h1,
@@ -731,6 +732,10 @@ html:not(.dark) .moon-icon {
    RESPONSIVE
    ======================================== */
 @media (max-width: 640px) {
+  .container {
+    padding: 0 1rem;
+  }
+
   .hamburger {
     display: flex;
   }
