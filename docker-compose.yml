@@ -1,0 +1,8 @@
+services:
+  blog:
+    build: .
+    image: blog_app:latest
+    container_name: blog_app
+    restart: always
+    ports:
+      - "127.0.0.1:7861:7860"
